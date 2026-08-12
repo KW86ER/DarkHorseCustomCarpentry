@@ -1,0 +1,36 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Contact Portal</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body style="background: #242629; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 2rem;">
+
+		<div style="width: 100%; max-width: 500px; background: rgba(0, 0, 0, 0.4); padding: 2.5rem; border-radius: 8px;">
+			
+			<a href="index.html" style="color: #ffffff; text-decoration: none; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; display: inline-block; margin-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 4px;">← Back to Gallery</a>
+			
+			<h1 style="color: #ffffff; margin-bottom: 0.5rem; font-size: 1.75rem;">Get in Touch</h1>
+			<p style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 2rem;">Drop a message below. Your data is handled through a secure portal to prevent spam. I will reply directly to your inbox.</p>
+			
+			<!-- Secure Link -->
+			<form action="https://formspree.io" method="POST" style="display: flex; flex-direction: column; gap: 1.25rem;">
+				
+				<div>
+					<label style="color: #ffffff; font-size: 0.75rem; text-transform: uppercase; display: block; margin-bottom: 0.5rem; font-weight: bold;">Your Email Address</label>
+					<input type="email" name="email" placeholder="name@example.com" required style="width: 100%; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #ffffff; padding: 0.75rem; border-radius: 4px;">
+				</div>
+				
+				<div>
+					<label style="color: #ffffff; font-size: 0.75rem; text-transform: uppercase; display: block; margin-bottom: 0.5rem; font-weight: bold;">Message</label>
+					<textarea name="message" placeholder="How can I help you?" required rows="6" style="width: 100%; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #ffffff; padding: 0.75rem; border-radius: 4px; resize: none;"></textarea>
+				</div>
+				
+				<button type="submit" style="width: 100%; background: #ffffff; color: #242629; border: none; padding: 0.85rem; font-weight: bold; border-radius: 4px; cursor: pointer; text-transform: uppercase;">Send Message</button>
+			</form>
+		</div>
+
+	</body>
+</html>
